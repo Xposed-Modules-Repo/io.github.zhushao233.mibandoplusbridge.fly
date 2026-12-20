@@ -18,6 +18,7 @@ Github源码：https://github.com/zhushao233/Miband-OPlusBridge-fly
 
 - Telegram 频道（版本发布与通知）：[OplusBridge_Fly_Channel](https://t.me/OplusBridge_Fly_Channel)
 - Telegram 交流群（使用与开发讨论）：[OPlusBridge_Fly](https://t.me/OPlusBridge_Fly)
+- QQ 群（使用与开发讨论）：[点击加入群聊](https://qm.qq.com/q/gCWCvDEYZW)（群号：338231878）
 
 ## 功能
 
